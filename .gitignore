@@ -8,3 +8,5 @@
 # Python cache
 __pycache__/
 *.pyc
+!XAUUSD_M5_DUKASCOPY_MASTER.csv
+!BTCUSD_M5_DUKASCOPY_MASTER.csv
