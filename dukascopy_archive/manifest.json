@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "source": "Dukascopy Swiss Bank (M1 • UTC+7 Vietnam Time)",
+  "format": "gzip-json (.json.gz)",
+  "updatedAt": "2026-12-13T09:07:42.548Z",
+  "symbols": {
+    "XAUUSD": {
+      "fromMonth": "2017-01",
+      "toMonth": "2026-12",
+      "totalMonths": 120,
+      "totalDays": 3089,
+      "totalCandles": 3524133,
+      "totalSizeMB": 66.37,
+      "byYear": {
+        "2017": {
+          "months": 12,
+          "days": 309,
+          "candles": 352788,
+          "sizeMB": 6.48
+        },
+        "2018": {
+          "months": 12,
+          "days": 311,
+          "candles": 353626,
+          "sizeMB": 6.41
+        },
+        "2019": {
+          "months": 12,
+          "days": 312,
+          "candles": 353287,
+          "sizeMB": 6.26
+        },
+        "2020": {
+          "months": 12,
+          "days": 311,
+          "candles": 355495,
+          "sizeMB": 6.77
+        },
+        "2021": {
+          "months": 12,
+          "days": 310,
+          "candles": 354346,
+          "sizeMB": 6.67
+        },
+        "2022": {
+          "months": 12,
+          "days": 311,
+          "candles": 354933,
+          "sizeMB": 6.78
+        },
+        "2023": {
+          "months": 12,
+          "days": 309,
+          "candles": 352969,
+          "sizeMB": 6.46
+        },
+        "2024": {
+          "months": 12,
+          "days": 312,
+          "candles": 355593,
+          "sizeMB": 6.77
+        },
+        "2025": {
+          "months": 12,
+          "days": 310,
+          "candles": 354116,
+          "sizeMB": 6.94
+        },
+        "2026": {
+          "months": 12,
+          "days": 294,
+          "candles": 336980,
+          "sizeMB": 6.85
+        }
+      }
+    },
+    "BTCUSD": {
+      "fromMonth": "2017-05",
+      "toMonth": "2026-12",
+      "totalMonths": 116,
+      "totalDays": 3414,
+      "totalCandles": 4633796,
+      "totalSizeMB": 89.38,
+      "byYear": {
+        "2017": {
+          "months": 8,
+          "days": 202,
+          "candles": 226012,
+          "sizeMB": 4.28
+        },
+        "2018": {
+          "months": 12,
+          "days": 312,
+          "candles": 364756,
+          "sizeMB": 6.66
+        },
+        "2019": {
+          "months": 12,
+          "days": 364,
+          "candles": 489823,
+          "sizeMB": 8.76
+        },
+        "2020": {
+          "months": 12,
+          "days": 364,
+          "candles": 495175,
+          "sizeMB": 9.28
+        },
+        "2021": {
+          "months": 12,
+          "days": 365,
+          "candles": 523884,
+          "sizeMB": 10.83
+        },
+        "2022": {
+          "months": 12,
+          "days": 365,
+          "candles": 505407,
+          "sizeMB": 9.66
+        },
+        "2023": {
+          "months": 12,
+          "days": 365,
+          "candles": 487139,
+          "sizeMB": 9.09
+        },
+        "2024": {
+          "months": 12,
+          "days": 365,
+          "candles": 521594,
+          "sizeMB": 10.4
+        },
+        "2025": {
+          "months": 12,
+          "days": 365,
+          "candles": 523541,
+          "sizeMB": 10.56
+        },
+        "2026": {
+          "months": 12,
+          "days": 347,
+          "candles": 496465,
+          "sizeMB": 9.85
+        }
+      }
+    }
+  }
+}
